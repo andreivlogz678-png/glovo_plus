@@ -1,0 +1,15 @@
+﻿@model List<glovo_plus.Models.Product>
+<h1>Menu</h1>
+<p>Explore our food options:</p>
+
+@foreach (var product in Model)
+{
+    <div style="display:flex; padding:10px; background-color:grey; border-radius : 10px; margin-bottom: 32px">
+        <img src="@Url.Content("~/images/" + product.FileName)" style="width:100px;height:100px; align-self:center; margin-left: 10px" />
+
+        <div style="margin-left:20px">
+            <h3>@product.Name</h3>
+            <p>@product.Description</p>
+        </div>
+    </div>
+}

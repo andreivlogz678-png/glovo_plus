@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\glovo plus.props" />
+</Project>

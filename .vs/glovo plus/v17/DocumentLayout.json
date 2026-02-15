@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/glovo_plus_database/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Catalin\\AppData\\Local\\Temp\\dbo.Products.data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\glovo plus.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\glovo plus.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|c:\\users\\catalin\\source\\repos\\glovo plus\\glovo plus\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{379B11F6-DF6E-47B9-A4D7-AD903A256A54}|glovo plus\\glovo plus.csproj|solutionrelative:glovo plus\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Catalin\\AppData\\Local\\Temp\\dbo.Products.data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Catalin\\AppData\\Local\\Temp\\dbo.Products.data.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Home\\Menu.cshtml",
+              "RelativeDocumentMoniker": "glovo plus\\Views\\Home\\Menu.cshtml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Home\\Menu.cshtml",
+              "RelativeToolTip": "glovo plus\\Views\\Home\\Menu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T16:09:21.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "glovo plus\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "glovo plus\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwB4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T18:14:52.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Products.data ",
+              "DocumentMoniker": "C:\\Users\\Catalin\\AppData\\Local\\Temp\\dbo.Products.data.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\dbo.Products.data.sql",
+              "ToolTip": "dbo.Products.data *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T18:18:08.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Products [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/glovo_plus_database/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "dbo.Products [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T18:19:36.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "glovo plus\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Models\\Product.cs",
+              "RelativeToolTip": "glovo plus\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T18:14:16.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "glovo plus",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj",
+              "RelativeDocumentMoniker": "glovo plus\\glovo plus.csproj",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj",
+              "RelativeToolTip": "glovo plus\\glovo plus.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T17:35:39.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Program.cs",
+              "RelativeDocumentMoniker": "glovo plus\\Program.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Program.cs",
+              "RelativeToolTip": "glovo plus\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T17:31:19.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "glovo plus.csproj",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj",
+              "RelativeDocumentMoniker": "glovo plus\\glovo plus.csproj",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\glovo plus.csproj",
+              "RelativeToolTip": "glovo plus\\glovo plus.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-15T17:36:11.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "glovo plus\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "glovo plus\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBwAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T16:05:22.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "glovo plus\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\glovo plus\\glovo plus\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "glovo plus\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T15:42:09.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
